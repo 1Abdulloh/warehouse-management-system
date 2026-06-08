@@ -1,0 +1,760 @@
+{
+  "products": [
+    {
+      "name": "Помидор черри",
+      "category": "Помидоры",
+      "unit": "кг",
+      "quantity": 500,
+      "price": 120,
+      "weight_kg": 0.02,
+      "width_cm": 3,
+      "depth_cm": 3,
+      "height_cm": 3,
+      "storage_zone": "Зона A",
+      "needs_refrigeration": true
+    },
+    {
+      "name": "Апельсин",
+      "category": "Цитрусовые",
+      "unit": "кг",
+      "quantity": 300,
+      "price": 85,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Молоко 1л",
+      "category": "Напитки",
+      "unit": "л",
+      "quantity": 200,
+      "price": 95,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Огурец грунтовой",
+      "category": "Огурцы",
+      "unit": "кг",
+      "quantity": 420,
+      "price": 115,
+      "weight_kg": 0.12,
+      "width_cm": 4,
+      "depth_cm": 4,
+      "height_cm": 18,
+      "storage_zone": "Зона A",
+      "needs_refrigeration": true
+    },
+    {
+      "name": "Лимон",
+      "category": "Цитрусовые",
+      "unit": "кг",
+      "quantity": 250,
+      "price": 145,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Кефир 2.5%",
+      "category": "Напитки",
+      "unit": "л",
+      "quantity": 180,
+      "price": 88,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Картофель молодой",
+      "category": "Овощи",
+      "unit": "кг",
+      "quantity": 1200,
+      "price": 48,
+      "weight_kg": 0.25,
+      "width_cm": 6,
+      "depth_cm": 6,
+      "height_cm": 8,
+      "storage_zone": "Зона C"
+    },
+    {
+      "name": "Морковь мытая",
+      "category": "Овощи",
+      "unit": "кг",
+      "quantity": 650,
+      "price": 58,
+      "storage_zone": "Зона C"
+    },
+    {
+      "name": "Лук красный",
+      "category": "Овощи",
+      "unit": "кг",
+      "quantity": 550,
+      "price": 75,
+      "weight_kg": 0.08,
+      "width_cm": 5,
+      "depth_cm": 5,
+      "height_cm": 7,
+      "storage_zone": "Зона C"
+    },
+    {
+      "name": "Яблоко Гренни",
+      "category": "Фрукты",
+      "unit": "кг",
+      "quantity": 480,
+      "price": 135,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Груша Дюшес",
+      "category": "Фрукты",
+      "unit": "кг",
+      "quantity": 290,
+      "price": 165,
+      "weight_kg": 0.2,
+      "width_cm": 6,
+      "depth_cm": 6,
+      "height_cm": 9,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Банан зеленый",
+      "category": "Фрукты",
+      "unit": "кг",
+      "quantity": 600,
+      "price": 92,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Виноград красный",
+      "category": "Фрукты",
+      "unit": "кг",
+      "quantity": 140,
+      "price": 270,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Салат Латук",
+      "category": "Зелень",
+      "unit": "шт",
+      "quantity": 220,
+      "price": 78,
+      "weight_kg": 0.25,
+      "width_cm": 14,
+      "depth_cm": 14,
+      "height_cm": 10,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Укроп свежий",
+      "category": "Зелень",
+      "unit": "пучок",
+      "quantity": 350,
+      "price": 38,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Петрушка кучерявая",
+      "category": "Зелень",
+      "unit": "пучок",
+      "quantity": 320,
+      "price": 40,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Шпинат листовой",
+      "category": "Зелень",
+      "unit": "кг",
+      "quantity": 100,
+      "price": 220,
+      "weight_kg": 0.05,
+      "width_cm": 10,
+      "depth_cm": 10,
+      "height_cm": 5,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Руккола дикая",
+      "category": "Зелень",
+      "unit": "кг",
+      "quantity": 70,
+      "price": 390,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Курица окорочка",
+      "category": "Мясо",
+      "unit": "кг",
+      "quantity": 280,
+      "price": 250,
+      "needs_refrigeration": true,
+      "storage_zone": "Морозильник"
+    },
+    {
+      "name": "Говядина лопатка",
+      "category": "Мясо",
+      "unit": "кг",
+      "quantity": 130,
+      "price": 580,
+      "weight_kg": 1.2,
+      "width_cm": 15,
+      "depth_cm": 10,
+      "height_cm": 8,
+      "needs_refrigeration": true,
+      "storage_zone": "Морозильник"
+    },
+    {
+      "name": "Свинина шея",
+      "category": "Мясо",
+      "unit": "кг",
+      "quantity": 190,
+      "price": 450,
+      "needs_refrigeration": true,
+      "storage_zone": "Морозильник"
+    },
+    {
+      "name": "Фарш свиной",
+      "category": "Мясо",
+      "unit": "кг",
+      "quantity": 210,
+      "price": 310,
+      "needs_refrigeration": true,
+      "storage_zone": "Морозильник"
+    },
+    {
+      "name": "Форель слабосоленая",
+      "category": "Рыба",
+      "unit": "кг",
+      "quantity": 90,
+      "price": 1100,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Сельдь атлантическая",
+      "category": "Рыба",
+      "unit": "кг",
+      "quantity": 200,
+      "price": 180,
+      "weight_kg": 0.35,
+      "width_cm": 8,
+      "depth_cm": 5,
+      "height_cm": 25,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Треска филе",
+      "category": "Рыба",
+      "unit": "кг",
+      "quantity": 160,
+      "price": 390,
+      "needs_refrigeration": true,
+      "storage_zone": "Морозильник"
+    },
+    {
+      "name": "Творог обезжиренный",
+      "category": "Молочка",
+      "unit": "кг",
+      "quantity": 160,
+      "price": 220,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Сметана 15%",
+      "category": "Молочка",
+      "unit": "кг",
+      "quantity": 140,
+      "price": 170,
+      "weight_kg": 0.5,
+      "width_cm": 10,
+      "depth_cm": 10,
+      "height_cm": 8,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Масло сливочное 82%",
+      "category": "Молочка",
+      "unit": "пачка",
+      "quantity": 450,
+      "price": 165,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Сыр Пармезан",
+      "category": "Молочка",
+      "unit": "кг",
+      "quantity": 60,
+      "price": 1200,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Йогурт греческий",
+      "category": "Напитки",
+      "unit": "шт",
+      "quantity": 380,
+      "price": 75,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Сок яблочный",
+      "category": "Напитки",
+      "unit": "л",
+      "quantity": 240,
+      "price": 110,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Вода негазированная",
+      "category": "Напитки",
+      "unit": "л",
+      "quantity": 700,
+      "price": 35,
+      "weight_kg": 1,
+      "width_cm": 9,
+      "depth_cm": 9,
+      "height_cm": 25,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Тархун натуральный",
+      "category": "Напитки",
+      "unit": "л",
+      "quantity": 160,
+      "price": 90,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Чай зеленый",
+      "category": "Бакалея",
+      "unit": "пачка",
+      "quantity": 280,
+      "price": 125,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Кофе в зернах",
+      "category": "Бакалея",
+      "unit": "кг",
+      "quantity": 80,
+      "price": 850,
+      "weight_kg": 0.5,
+      "width_cm": 12,
+      "depth_cm": 8,
+      "height_cm": 6,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Сахар рафинад",
+      "category": "Бакалея",
+      "unit": "кг",
+      "quantity": 450,
+      "price": 70,
+      "storage_zone": "Зона C"
+    },
+    {
+      "name": "Мука ржаная",
+      "category": "Бакалея",
+      "unit": "кг",
+      "quantity": 300,
+      "price": 60,
+      "storage_zone": "Зона C"
+    },
+    {
+      "name": "Рис басмати",
+      "category": "Бакалея",
+      "unit": "кг",
+      "quantity": 200,
+      "price": 150,
+      "weight_kg": 0.9,
+      "width_cm": 11,
+      "depth_cm": 6,
+      "height_cm": 18,
+      "storage_zone": "Зона C"
+    },
+    {
+      "name": "Гречка ядрица",
+      "category": "Бакалея",
+      "unit": "кг",
+      "quantity": 320,
+      "price": 100,
+      "storage_zone": "Зона C"
+    },
+    {
+      "name": "Спагетти",
+      "category": "Бакалея",
+      "unit": "пачка",
+      "quantity": 550,
+      "price": 70,
+      "storage_zone": "Зона C"
+    },
+    {
+      "name": "Масло оливковое",
+      "category": "Бакалея",
+      "unit": "л",
+      "quantity": 150,
+      "price": 550,
+      "weight_kg": 0.92,
+      "width_cm": 8,
+      "depth_cm": 8,
+      "height_cm": 26,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Яйцо С0",
+      "category": "Бакалея",
+      "unit": "дес",
+      "quantity": 350,
+      "price": 110,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Хлеб зерновой",
+      "category": "Хлеб",
+      "unit": "шт",
+      "quantity": 200,
+      "price": 60,
+      "weight_kg": 0.4,
+      "width_cm": 12,
+      "depth_cm": 12,
+      "height_cm": 8,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Хлеб ржаной",
+      "category": "Хлеб",
+      "unit": "шт",
+      "quantity": 160,
+      "price": 50,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Круассан",
+      "category": "Хлеб",
+      "unit": "шт",
+      "quantity": 220,
+      "price": 45,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Печенье Юбилейное",
+      "category": "Снэки",
+      "unit": "кг",
+      "quantity": 180,
+      "price": 160,
+      "weight_kg": 0.15,
+      "width_cm": 20,
+      "depth_cm": 15,
+      "height_cm": 5,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Чипсы паприка",
+      "category": "Снэки",
+      "unit": "пачка",
+      "quantity": 450,
+      "price": 90,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Сухарики чесночные",
+      "category": "Снэки",
+      "unit": "пачка",
+      "quantity": 380,
+      "price": 42,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Шоколад горький",
+      "category": "Сладости",
+      "unit": "плитка",
+      "quantity": 270,
+      "price": 110,
+      "weight_kg": 0.1,
+      "width_cm": 16,
+      "depth_cm": 8,
+      "height_cm": 1,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Конфеты шоколадные",
+      "category": "Сладости",
+      "unit": "кг",
+      "quantity": 200,
+      "price": 450,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Мармелад жевательный",
+      "category": "Сладости",
+      "unit": "кг",
+      "quantity": 140,
+      "price": 190,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Мороженое эскимо",
+      "category": "Сладости",
+      "unit": "шт",
+      "quantity": 550,
+      "price": 85,
+      "needs_refrigeration": true,
+      "storage_zone": "Морозильник"
+    },
+    {
+      "name": "Мед липовый",
+      "category": "Сладости",
+      "unit": "банка",
+      "quantity": 100,
+      "price": 380,
+      "weight_kg": 0.45,
+      "width_cm": 7,
+      "depth_cm": 7,
+      "height_cm": 12,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Перец чили",
+      "category": "Овощи",
+      "unit": "кг",
+      "quantity": 90,
+      "price": 450,
+      "weight_kg": 0.01,
+      "width_cm": 2,
+      "depth_cm": 2,
+      "height_cm": 10,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Капуста брокколи",
+      "category": "Овощи",
+      "unit": "кг",
+      "quantity": 170,
+      "price": 210,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Тыква мускатная",
+      "category": "Овощи",
+      "unit": "кг",
+      "quantity": 350,
+      "price": 80,
+      "storage_zone": "Зона C"
+    },
+    {
+      "name": "Дайкон",
+      "category": "Овощи",
+      "unit": "кг",
+      "quantity": 120,
+      "price": 130,
+      "weight_kg": 0.4,
+      "width_cm": 6,
+      "depth_cm": 6,
+      "height_cm": 25,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Кинза свежая",
+      "category": "Зелень",
+      "unit": "пучок",
+      "quantity": 170,
+      "price": 48,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Базилик фиолетовый",
+      "category": "Зелень",
+      "unit": "пучок",
+      "quantity": 130,
+      "price": 70,
+      "weight_kg": 0.03,
+      "width_cm": 6,
+      "depth_cm": 6,
+      "height_cm": 15,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Грейпфрут розовый",
+      "category": "Цитрусовые",
+      "unit": "кг",
+      "quantity": 140,
+      "price": 160,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Мандарины",
+      "category": "Цитрусовые",
+      "unit": "кг",
+      "quantity": 400,
+      "price": 130,
+      "weight_kg": 0.07,
+      "width_cm": 5,
+      "depth_cm": 5,
+      "height_cm": 5,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Пекинская капуста",
+      "category": "Овощи",
+      "unit": "шт",
+      "quantity": 150,
+      "price": 95,
+      "weight_kg": 0.5,
+      "width_cm": 15,
+      "depth_cm": 12,
+      "height_cm": 20,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Свекла столовая",
+      "category": "Овощи",
+      "unit": "кг",
+      "quantity": 500,
+      "price": 52,
+      "storage_zone": "Зона C"
+    },
+    {
+      "name": "Чеснок",
+      "category": "Овощи",
+      "unit": "кг",
+      "quantity": 200,
+      "price": 180,
+      "weight_kg": 0.05,
+      "width_cm": 4,
+      "depth_cm": 4,
+      "height_cm": 5,
+      "storage_zone": "Зона C"
+    },
+    {
+      "name": "Кабачок",
+      "category": "Овощи",
+      "unit": "кг",
+      "quantity": 230,
+      "price": 90,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Баклажан",
+      "category": "Овощи",
+      "unit": "кг",
+      "quantity": 190,
+      "price": 140,
+      "weight_kg": 0.25,
+      "width_cm": 6,
+      "depth_cm": 6,
+      "height_cm": 18,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Нектарин",
+      "category": "Фрукты",
+      "unit": "кг",
+      "quantity": 210,
+      "price": 200,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Персик",
+      "category": "Фрукты",
+      "unit": "кг",
+      "quantity": 180,
+      "price": 220,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Слива венгерка",
+      "category": "Фрукты",
+      "unit": "кг",
+      "quantity": 160,
+      "price": 170,
+      "weight_kg": 0.04,
+      "width_cm": 4,
+      "depth_cm": 4,
+      "height_cm": 5,
+      "storage_zone": "Зона B"
+    },
+    {
+      "name": "Клубника",
+      "category": "Фрукты",
+      "unit": "кг",
+      "quantity": 100,
+      "price": 350,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Индейка филе",
+      "category": "Мясо",
+      "unit": "кг",
+      "quantity": 150,
+      "price": 370,
+      "needs_refrigeration": true,
+      "storage_zone": "Морозильник"
+    },
+    {
+      "name": "Гусь тушка",
+      "category": "Мясо",
+      "unit": "кг",
+      "quantity": 60,
+      "price": 490,
+      "weight_kg": 3.5,
+      "width_cm": 25,
+      "depth_cm": 18,
+      "height_cm": 12,
+      "needs_refrigeration": true,
+      "storage_zone": "Морозильник"
+    },
+    {
+      "name": "Сардины",
+      "category": "Рыба",
+      "unit": "кг",
+      "quantity": 130,
+      "price": 280,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Пангасиус филе",
+      "category": "Рыба",
+      "unit": "кг",
+      "quantity": 250,
+      "price": 190,
+      "needs_refrigeration": true,
+      "storage_zone": "Морозильник"
+    },
+    {
+      "name": "Ряженка 4%",
+      "category": "Напитки",
+      "unit": "л",
+      "quantity": 170,
+      "price": 100,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    },
+    {
+      "name": "Простокваша",
+      "category": "Напитки",
+      "unit": "л",
+      "quantity": 120,
+      "price": 80,
+      "needs_refrigeration": true,
+      "storage_zone": "Холодильник"
+    }
+  ]
+}
